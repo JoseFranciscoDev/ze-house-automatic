@@ -8,6 +8,7 @@ class Miss:
 
     @staticmethod
     def show_disciplines():
+        print("Matérias disponíveis:")
         for discipline in disciplines:
             print(discipline)
 
